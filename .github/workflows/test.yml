@@ -108,6 +108,6 @@ jobs:
   all-tests-passed:
     name: All Tests Passed
     needs: [unit-tests, integration-tests, framework-detection]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     steps:
       - run: echo "✅ All tests passed!"
